@@ -898,20 +898,31 @@ img.img-top {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  margin-block: 40px;
+  margin-block: 32px;
+  padding: 6px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, .1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
+/* Same look as the desktop nav pill, sized for touch */
 .mobile-menu__nav a {
-  padding-block: 8px;
-  font: 400 clamp(38px, 9vw, 56px)/1.1 var(--fd);
+  padding: 16px 22px;
+  border-radius: var(--r-pill);
+  font: 500 18px/24px var(--fb);
   text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+
+.mobile-menu__nav a:hover {
+  background: rgba(255, 255, 255, .12);
 }
 
 .mobile-menu__nav a[aria-current="page"] {
-  color: #FFFFFF;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 8px;
+  background: #FFFFFF;
+  color: #000000;
+  font-weight: 600;
 }
 
 .mobile-menu__foot {
