@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Mbeks Travels — Enquiry form
+   Mbeks Travels: Enquiry form
    Validates the form, then opens WhatsApp with the answers pre-filled.
    Loaded on contacts.html only.
    ========================================================================== */

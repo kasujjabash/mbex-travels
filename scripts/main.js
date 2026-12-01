@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Mbeks Travels — Site-wide behaviour
+   Mbeks Travels: Site-wide behaviour
    Each feature is a small function that does nothing if its markup is absent,
    so this one file is safe to load on every page.
 
@@ -463,7 +463,7 @@
     const PHOTO_LENGTH = .3;
 
     function photoFrame(t) {
-      // 0–30% rise in, hold, 70–100% drift out
+      // 0 to 30% rise in, hold, 70 to 100% drift out
       if (t <= 0) return { o: 0, y: 140, s: .82 };
       if (t >= 1) return { o: 0, y: -140, s: 1.06 };
       if (t < .3) {
@@ -498,7 +498,7 @@
         el.style.transform = `translateY(${lerp(30, 0, extraT)}px)`;
       });
 
-      // Photos: staggered so 2–4 are on screen at once
+      // Photos: staggered so 2 to 4 are on screen at once
       photos.forEach((photo, i) => {
         const t = (p - (PHOTO_START + i * PHOTO_STEP)) / PHOTO_LENGTH;
         const f = photoFrame(t);

@@ -4,18 +4,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Gallery | Mbeks Travels</title>
-  <meta name="description" content="Photos from Mbeks Travels trips: wildlife, national parks, beaches, group trips and adventures.">
+  <title>Travel Photo Gallery | Mbeks Travels</title>
+  <meta name="description" content="Real photos from Mbeks Travels trips: safaris at Murchison Falls, rhinos at Ziwa, the Nile in Jinja, Sipi Falls, Zanzibar beaches and group adventures.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://mbekstravels.com/gallery.html">
   <meta name="theme-color" content="#02341B">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Mbeks Travels">
-  <meta property="og:title" content="Gallery | Mbeks Travels">
-  <meta property="og:description" content="Photos from Mbeks Travels trips: wildlife, national parks, beaches, group trips and adventures.">
+  <meta property="og:title" content="Travel Photo Gallery | Mbeks Travels">
+  <meta property="og:description" content="Real photos from Mbeks Travels trips: safaris at Murchison Falls, rhinos at Ziwa, the Nile in Jinja, Sipi Falls, Zanzibar beaches and group adventures.">
   <meta property="og:url" content="https://mbekstravels.com/gallery.html">
-  <meta property="og:image" content="https://mbekstravels.com/assets/images/photos/murchison-gate-jump-1600.webp">
+  <meta property="og:image" content="https://mbekstravels.com/assets/images/share/murchison-gate.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Travellers jumping for joy at the Murchison Falls National Park gate">
+  <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Travel Photo Gallery | Mbeks Travels">
+  <meta name="twitter:description" content="Real photos from Mbeks Travels trips: safaris at Murchison Falls, rhinos at Ziwa, the Nile in Jinja, Sipi Falls, Zanzibar beaches and group adventures.">
+  <meta name="twitter:image" content="https://mbekstravels.com/assets/images/share/murchison-gate.jpg">
 
   <link rel="icon" href="assets/images/brand/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
@@ -26,6 +34,26 @@
   <link rel="stylesheet" href="styles/sections.css">
   <link rel="stylesheet" href="styles/pages.css">
   <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json" data-seo>
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mbekstravels.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Gallery",
+        "item": "https://mbekstravels.com/gallery.html"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body id="top">
@@ -99,15 +127,93 @@
       </div>
     </section>
 
+    <!-- ============ Highlights carousel ============
+         Swipe or use the arrows; tap a photo to open it full size (scripts/gallery.js) -->
+    <section class="section theme-sand highlights" aria-labelledby="highlights-title" data-highlights>
+      <div class="wrap highlights__head">
+        <div class="section-head__title">
+          <p class="eyebrow">Highlights</p>
+          <h2 class="h2" id="highlights-title">Favourite Moments</h2>
+        </div>
+        <div class="highlights__controls">
+          <button class="round-btn" type="button" data-highlights-prev><span class="visually-hidden">Previous photos</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+          <button class="round-btn" type="button" data-highlights-next><span class="visually-hidden">Next photos</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+
+      <ol class="highlights__track" data-highlights-track>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/murchison-gate-jump-1200.webp" srcset="assets/images/photos/murchison-gate-jump-800.webp 800w, assets/images/photos/murchison-gate-jump-1200.webp 1200w, assets/images/photos/murchison-gate-jump-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="Travellers jumping for joy at the Murchison Falls National Park gate" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">01</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Group Trips</span><span class="highlight__title">Murchison Falls National Park</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/ziwa-rhinos-1200.webp" srcset="assets/images/photos/ziwa-rhinos-800.webp 800w, assets/images/photos/ziwa-rhinos-1200.webp 1200w, assets/images/photos/ziwa-rhinos-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="White rhinos grazing under the trees at Ziwa Rhino Sanctuary" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">02</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Wildlife</span><span class="highlight__title">Ziwa Rhino Sanctuary</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/nile-tubing-jinja-1200.webp" srcset="assets/images/photos/nile-tubing-jinja-800.webp 800w, assets/images/photos/nile-tubing-jinja-1200.webp 1200w, assets/images/photos/nile-tubing-jinja-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="Friends in helmets tubing down the Nile rapids in Jinja" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">03</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Adventure</span><span class="highlight__title">Tubing the Nile in Jinja</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/sipi-falls-hike-960.webp" srcset="assets/images/photos/sipi-falls-hike-800.webp 800w, assets/images/photos/sipi-falls-hike-960.webp 960w" sizes="(max-width: 819px) 75vw, 380px" alt="A hiker celebrating at the foot of Sipi Falls in eastern Uganda" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">04</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Adventure</span><span class="highlight__title">Sipi Falls</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/zanzibar-hat-beach-1200.webp" srcset="assets/images/photos/zanzibar-hat-beach-800.webp 800w, assets/images/photos/zanzibar-hat-beach-1200.webp 1200w, assets/images/photos/zanzibar-hat-beach-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="A traveller in a Hakuna Matata sun hat relaxing in clear turquoise water in Zanzibar" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">05</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Beaches</span><span class="highlight__title">Zanzibar</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/safari-van-group-1200.webp" srcset="assets/images/photos/safari-van-group-800.webp 800w, assets/images/photos/safari-van-group-1200.webp 1200w, assets/images/photos/safari-van-group-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="Travellers waving from the roof of a Mbeks safari van" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">06</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Group Trips</span><span class="highlight__title">On the road to Murchison</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/savanna-picnic-1200.webp" srcset="assets/images/photos/savanna-picnic-800.webp 800w, assets/images/photos/savanna-picnic-1200.webp 1200w, assets/images/photos/savanna-picnic-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="A family picnic on the savanna with Mbeks Travels fans" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">07</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Group Trips</span><span class="highlight__title">A picnic on the savanna</span></span>
+              </button>
+            </li>
+            <li class="highlight">
+              <button class="highlight__btn" type="button" data-cursor="View">
+                <img src="assets/images/photos/safari-van-sunset-1200.webp" srcset="assets/images/photos/safari-van-sunset-800.webp 800w, assets/images/photos/safari-van-sunset-1200.webp 1200w, assets/images/photos/safari-van-sunset-1600.webp 1600w" sizes="(max-width: 819px) 75vw, 380px" alt="A safari van silhouetted against an orange sunset sky" width="800" height="1067" loading="lazy" decoding="async">
+                <span class="highlight__num">08</span>
+                <span class="highlight__body"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="highlight__title">Sunset game drive</span></span>
+              </button>
+            </li>
+      </ol>
+
+      <div class="wrap">
+        <div class="highlights__progress" aria-hidden="true"><span data-highlights-bar></span></div>
+      </div>
+    </section>
+
     <!-- ============ Gallery ============
          Each item: data-theme = wildlife | parks | beaches | group | adventure.
-         Tile size: photo-grid__item--feature (2×2), --tall (portrait), --wide.
+         Tile size: (2×2), --tall (portrait), --wide.
          Update the counts in the filter buttons when adding photos. -->
     <section class="section theme-light gallery" aria-labelledby="gallery-title" data-gallery>
       <div class="wrap">
         <div class="section-head gallery-head">
           <div class="section-head__title">
-            <p class="eyebrow">Our Moments</p>
+            <p class="eyebrow">All Photos</p>
             <h2 class="h2" id="gallery-title">Every Photo Tells a Story</h2>
           </div>
           <p class="lead">Real travellers on real Mbeks trips. Pick a theme, then tap any photo to see it full size.</p>
@@ -126,57 +232,57 @@
         <p class="visually-hidden" aria-live="polite" data-gallery-status></p>
 
         <ul class="photo-grid">
-          <li class="photo-grid__item photo-grid__item--feature" data-theme="parks">
+          <li class="photo-grid__item" data-theme="parks">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/murchison-gate-group-1200.webp" srcset="assets/images/photos/murchison-gate-group-800.webp 800w, assets/images/photos/murchison-gate-group-1200.webp 1200w, assets/images/photos/murchison-gate-group-1600.webp 1600w" sizes="(max-width: 819px) 100vw, 50vw" alt="A Mbeks Travels group at the Murchison Falls National Park gate" width="800" height="533" loading="lazy" decoding="async">
+              <img src="assets/images/photos/murchison-gate-group-1200.webp" srcset="assets/images/photos/murchison-gate-group-800.webp 800w, assets/images/photos/murchison-gate-group-1200.webp 1200w, assets/images/photos/murchison-gate-group-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A Mbeks Travels group at the Murchison Falls National Park gate" width="800" height="533" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="photo-grid__text">A Mbeks Travels group at the Murchison Falls National Park gate</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="wildlife">
+          <li class="photo-grid__item" data-theme="wildlife">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/ziwa-rhinos-1200.webp" srcset="assets/images/photos/ziwa-rhinos-800.webp 800w, assets/images/photos/ziwa-rhinos-1200.webp 1200w, assets/images/photos/ziwa-rhinos-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="White rhinos grazing under the trees at Ziwa Rhino Sanctuary" width="800" height="1067" loading="lazy" decoding="async">
+              <img src="assets/images/photos/ziwa-rhinos-1200.webp" srcset="assets/images/photos/ziwa-rhinos-800.webp 800w, assets/images/photos/ziwa-rhinos-1200.webp 1200w, assets/images/photos/ziwa-rhinos-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="White rhinos grazing under the trees at Ziwa Rhino Sanctuary" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Wildlife</span><span class="photo-grid__text">White rhinos grazing under the trees at Ziwa Rhino Sanctuary</span></span>
             </button>
           </li>
           <li class="photo-grid__item" data-theme="group">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/safari-van-group-1200.webp" srcset="assets/images/photos/safari-van-group-800.webp 800w, assets/images/photos/safari-van-group-1200.webp 1200w, assets/images/photos/safari-van-group-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="Travellers waving from the roof of a Mbeks safari van" width="800" height="600" loading="lazy" decoding="async">
+              <img src="assets/images/photos/safari-van-group-1200.webp" srcset="assets/images/photos/safari-van-group-800.webp 800w, assets/images/photos/safari-van-group-1200.webp 1200w, assets/images/photos/safari-van-group-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="Travellers waving from the roof of a Mbeks safari van" width="800" height="600" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Group Trips</span><span class="photo-grid__text">Travellers waving from the roof of a Mbeks safari van</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="group">
+          <li class="photo-grid__item" data-theme="group">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/savanna-picnic-1200.webp" srcset="assets/images/photos/savanna-picnic-800.webp 800w, assets/images/photos/savanna-picnic-1200.webp 1200w, assets/images/photos/savanna-picnic-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="A family picnic on the savanna with Mbeks Travels fans" width="800" height="1067" loading="lazy" decoding="async">
+              <img src="assets/images/photos/savanna-picnic-1200.webp" srcset="assets/images/photos/savanna-picnic-800.webp 800w, assets/images/photos/savanna-picnic-1200.webp 1200w, assets/images/photos/savanna-picnic-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A family picnic on the savanna with Mbeks Travels fans" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Group Trips</span><span class="photo-grid__text">A family picnic on the savanna with Mbeks Travels fans</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="adventure">
+          <li class="photo-grid__item" data-theme="adventure">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/sipi-river-sign-960.webp" srcset="assets/images/photos/sipi-river-sign-800.webp 800w, assets/images/photos/sipi-river-sign-960.webp 960w" sizes="(max-width: 819px) 50vw, 25vw" alt="A traveller posing by the Sipi River sign among green hills" width="800" height="1067" loading="lazy" decoding="async">
+              <img src="assets/images/photos/sipi-river-sign-960.webp" srcset="assets/images/photos/sipi-river-sign-800.webp 800w, assets/images/photos/sipi-river-sign-960.webp 960w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A traveller posing by the Sipi River sign among green hills" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Adventure</span><span class="photo-grid__text">A traveller posing by the Sipi River sign among green hills</span></span>
             </button>
           </li>
           <li class="photo-grid__item" data-theme="group">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/murchison-gate-jump-1200.webp" srcset="assets/images/photos/murchison-gate-jump-800.webp 800w, assets/images/photos/murchison-gate-jump-1200.webp 1200w, assets/images/photos/murchison-gate-jump-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="Travellers jumping for joy at the Murchison Falls National Park gate" width="800" height="533" loading="lazy" decoding="async">
+              <img src="assets/images/photos/murchison-gate-jump-1200.webp" srcset="assets/images/photos/murchison-gate-jump-800.webp 800w, assets/images/photos/murchison-gate-jump-1200.webp 1200w, assets/images/photos/murchison-gate-jump-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="Travellers jumping for joy at the Murchison Falls National Park gate" width="800" height="533" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Group Trips</span><span class="photo-grid__text">Travellers jumping for joy at the Murchison Falls National Park gate</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="parks">
+          <li class="photo-grid__item" data-theme="parks">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/safari-van-sunset-1200.webp" srcset="assets/images/photos/safari-van-sunset-800.webp 800w, assets/images/photos/safari-van-sunset-1200.webp 1200w, assets/images/photos/safari-van-sunset-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="A safari van silhouetted against an orange sunset sky" width="800" height="1067" loading="lazy" decoding="async">
+              <img src="assets/images/photos/safari-van-sunset-1200.webp" srcset="assets/images/photos/safari-van-sunset-800.webp 800w, assets/images/photos/safari-van-sunset-1200.webp 1200w, assets/images/photos/safari-van-sunset-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A safari van silhouetted against an orange sunset sky" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="photo-grid__text">A safari van silhouetted against an orange sunset sky</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="group">
+          <li class="photo-grid__item" data-theme="group">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/safari-van-selfie-1200.webp" srcset="assets/images/photos/safari-van-selfie-800.webp 800w, assets/images/photos/safari-van-selfie-1200.webp 1200w, assets/images/photos/safari-van-selfie-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="A traveller taking a selfie with friends on the safari van behind him" width="800" height="1067" loading="lazy" decoding="async">
+              <img src="assets/images/photos/safari-van-selfie-1200.webp" srcset="assets/images/photos/safari-van-selfie-800.webp 800w, assets/images/photos/safari-van-selfie-1200.webp 1200w, assets/images/photos/safari-van-selfie-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A traveller taking a selfie with friends on the safari van behind him" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Group Trips</span><span class="photo-grid__text">A traveller taking a selfie with friends on the safari van behind him</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="parks">
+          <li class="photo-grid__item" data-theme="parks">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/mbeks-traveller-river-1200.webp" srcset="assets/images/photos/mbeks-traveller-river-800.webp 800w, assets/images/photos/mbeks-traveller-river-1200.webp 1200w, assets/images/photos/mbeks-traveller-river-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="A traveller in a Mbeks Travels vest looking out over the river" width="800" height="1200" loading="lazy" decoding="async">
+              <img src="assets/images/photos/mbeks-traveller-river-1200.webp" srcset="assets/images/photos/mbeks-traveller-river-800.webp 800w, assets/images/photos/mbeks-traveller-river-1200.webp 1200w, assets/images/photos/mbeks-traveller-river-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A traveller in a Mbeks Travels vest looking out over the river" width="800" height="1200" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="photo-grid__text">A traveller in a Mbeks Travels vest looking out over the river</span></span>
             </button>
           </li>
@@ -186,7 +292,7 @@
               <span class="photo-grid__cap"><span class="photo-grid__tag">Wildlife</span><span class="photo-grid__text">An elephant walking across the savanna</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="beaches">
+          <li class="photo-grid__item" data-theme="beaches">
             <button class="photo-grid__btn" type="button" data-cursor="View">
               <img src="assets/images/photos/zanzibar-palms-800.webp" alt="Palm trees over a Zanzibar beach" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Beaches</span><span class="photo-grid__text">Palm trees over a Zanzibar beach</span></span>
@@ -198,13 +304,13 @@
               <span class="photo-grid__cap"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="photo-grid__text">An acacia tree on the savanna at sunset</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="group">
+          <li class="photo-grid__item" data-theme="group">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img class="img-top" src="assets/images/photos/savanna-group-family-1200.webp" srcset="assets/images/photos/savanna-group-family-800.webp 800w, assets/images/photos/savanna-group-family-1200.webp 1200w, assets/images/photos/savanna-group-family-1600.webp 1600w" sizes="(max-width: 819px) 50vw, 25vw" alt="A group of travellers and a child posing together on the savanna" width="800" height="1067" loading="lazy" decoding="async">
+              <img class="img-top" src="assets/images/photos/savanna-group-family-1200.webp" srcset="assets/images/photos/savanna-group-family-800.webp 800w, assets/images/photos/savanna-group-family-1200.webp 1200w, assets/images/photos/savanna-group-family-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A group of travellers and a child posing together on the savanna" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Group Trips</span><span class="photo-grid__text">A group of travellers and a child posing together on the savanna</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="wildlife">
+          <li class="photo-grid__item" data-theme="wildlife">
             <button class="photo-grid__btn" type="button" data-cursor="View">
               <img src="assets/images/photos/forest-elephant-800.webp" alt="An elephant among forest trees" width="800" height="1143" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Wildlife</span><span class="photo-grid__text">An elephant among forest trees</span></span>
@@ -222,7 +328,7 @@
               <span class="photo-grid__cap"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="photo-grid__text">A waterfall in lush forest</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="beaches">
+          <li class="photo-grid__item" data-theme="beaches">
             <button class="photo-grid__btn" type="button" data-cursor="View">
               <img src="assets/images/photos/maldives-villas-800.webp" alt="Overwater villas in the Maldives" width="800" height="1000" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Beaches</span><span class="photo-grid__text">Overwater villas in the Maldives</span></span>
@@ -234,9 +340,9 @@
               <span class="photo-grid__cap"><span class="photo-grid__tag">Wildlife</span><span class="photo-grid__text">A giraffe beside an acacia tree</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--tall" data-theme="adventure">
+          <li class="photo-grid__item" data-theme="adventure">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/sipi-falls-hike-960.webp" srcset="assets/images/photos/sipi-falls-hike-800.webp 800w, assets/images/photos/sipi-falls-hike-960.webp 960w" sizes="(max-width: 819px) 50vw, 25vw" alt="A hiker celebrating at the foot of Sipi Falls in eastern Uganda" width="800" height="1067" loading="lazy" decoding="async">
+              <img src="assets/images/photos/sipi-falls-hike-960.webp" srcset="assets/images/photos/sipi-falls-hike-800.webp 800w, assets/images/photos/sipi-falls-hike-960.webp 960w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="A hiker celebrating at the foot of Sipi Falls in eastern Uganda" width="800" height="1067" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Adventure</span><span class="photo-grid__text">A hiker celebrating at the foot of Sipi Falls in eastern Uganda</span></span>
             </button>
           </li>
@@ -264,9 +370,9 @@
               <span class="photo-grid__cap"><span class="photo-grid__tag">Wildlife</span><span class="photo-grid__text">A safari vehicle on a game drive</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--wide" data-theme="adventure">
+          <li class="photo-grid__item" data-theme="adventure">
             <button class="photo-grid__btn" type="button" data-cursor="View">
-              <img src="assets/images/photos/nile-tubing-jinja-1200.webp" srcset="assets/images/photos/nile-tubing-jinja-800.webp 800w, assets/images/photos/nile-tubing-jinja-1200.webp 1200w, assets/images/photos/nile-tubing-jinja-1600.webp 1600w" sizes="(max-width: 819px) 100vw, 50vw" alt="Friends in helmets tubing down the Nile rapids in Jinja" width="800" height="450" loading="lazy" decoding="async">
+              <img src="assets/images/photos/nile-tubing-jinja-1200.webp" srcset="assets/images/photos/nile-tubing-jinja-800.webp 800w, assets/images/photos/nile-tubing-jinja-1200.webp 1200w, assets/images/photos/nile-tubing-jinja-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="Friends in helmets tubing down the Nile rapids in Jinja" width="800" height="450" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Adventure</span><span class="photo-grid__text">Friends in helmets tubing down the Nile rapids in Jinja</span></span>
             </button>
           </li>
@@ -294,7 +400,7 @@
               <span class="photo-grid__cap"><span class="photo-grid__tag">Beaches</span><span class="photo-grid__text">Clear turquoise water on a tropical beach</span></span>
             </button>
           </li>
-          <li class="photo-grid__item photo-grid__item--wide" data-theme="parks">
+          <li class="photo-grid__item" data-theme="parks">
             <button class="photo-grid__btn" type="button" data-cursor="View">
               <img src="assets/images/photos/boat-lake-800.webp" alt="A wooden boat on a calm lake" width="800" height="533" loading="lazy" decoding="async">
               <span class="photo-grid__cap"><span class="photo-grid__tag">Parks &amp; Landscapes</span><span class="photo-grid__text">A wooden boat on a calm lake</span></span>
@@ -306,7 +412,7 @@
 
     <!-- ============ Closing call to action ============ -->
     <section class="photo-band" aria-labelledby="gallery-cta-title">
-      <img class="photo-band__bg" src="assets/images/photos/savanna-picnic-1200.webp" srcset="assets/images/photos/savanna-picnic-800.webp 800w, assets/images/photos/savanna-picnic-1200.webp 1200w, assets/images/photos/savanna-picnic-1600.webp 1600w" sizes="100vw" alt="" width="800" height="1067" loading="lazy" decoding="async">
+      <img class="photo-band__bg" src="assets/images/photos/savanna-picnic-1200.webp" srcset="assets/images/photos/savanna-picnic-800.webp 800w, assets/images/photos/savanna-picnic-1200.webp 1200w, assets/images/photos/savanna-picnic-1600.webp 1600w" sizes="(max-width: 819px) 50vw, (max-width: 1079px) 33vw, 25vw" alt="" width="800" height="1067" loading="lazy" decoding="async">
       <div class="wrap photo-band__inner">
         <p class="eyebrow">Your Story Next</p>
         <h2 class="h2" id="gallery-cta-title">Want to Be in the Next Photo?</h2>
@@ -360,7 +466,7 @@
           <dl class="footer-contact">
             <div>
               <dt>Phone</dt>
-              <dd><a href="tel:+256706580418">0706 580 418</a> / <a href="tel:+256793675945">0793 675 945</a></dd>
+              <dd><a href="tel:+256706580418">0706 580 418</a> / <a href="tel:+256783675945">0783 675 945</a></dd>
             </div>
             <div>
               <dt>WhatsApp</dt>

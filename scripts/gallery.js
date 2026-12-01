@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Mbeks Travels — Gallery: theme filters + lightbox
+   Mbeks Travels gallery: theme filters + lightbox
    Loaded on gallery.html only.
    ========================================================================== */
 
