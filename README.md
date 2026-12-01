@@ -31,6 +31,8 @@ scripts/
 assets/
   images/brand/       Logo: original PNG, logo-160/320.webp (header, footer),
                       favicon-48.png, apple-touch-icon.png, logo-512.png (Google)
+  images/share/       1200x630 JPGs used when a page is shared (og:image)
+  images/icons/       Social media icons (footer)
   images/photos/      Photos as <name>-800.webp (-1600.webp for page banners)
   images/originals/   Full-size originals of the client's own photos and video,
                       renamed to match. Not used by the site: keep them out of
